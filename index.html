@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Apple Of My Eye</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#fafafa;
+color:#333;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:0 20px;
+}
+
+/* HEADER */
+
+header{
+background:white;
+border-bottom:1px solid #eee;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+height:70px;
+}
+
+.menu a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+}
+
+.cart{
+background:black;
+color:white;
+padding:8px 14px;
+border-radius:6px;
+}
+
+/* HERO SLIDER */
+
+.hero{
+position:relative;
+overflow:hidden;
+}
+
+.slide{
+display:none;
+}
+
+.slide img{
+width:100%;
+height:450px;
+object-fit:cover;
+}
+
+.active{
+display:block;
+}
+
+.hero-text{
+position:absolute;
+top:50%;
+left:8%;
+transform:translateY(-50%);
+color:white;
+}
+
+.hero-text h1{
+font-size:42px;
+}
+
+/* CATEGORY */
+
+.categories{
+padding:60px 0;
+}
+
+.cat-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.cat-card{
+position:relative;
+border-radius:10px;
+overflow:hidden;
+}
+
+.cat-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.cat-title{
+position:absolute;
+bottom:10px;
+left:15px;
+color:white;
+font-size:20px;
+}
+
+/* PRODUCT GRID */
+
+.products{
+padding:60px 0;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 4px 10px rgba(0,0,0,0.06);
+}
+
+.card img{
+width:100%;
+}
+
+.card-body{
+padding:15px;
+}
+
+.price{
+font-weight:bold;
+}
+
+/* PROMO */
+
+.promo{
+background:#ffe4e6;
+padding:60px 0;
+text-align:center;
+}
+
+.promo h2{
+font-size:32px;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+padding:60px 0;
+text-align:center;
+}
+
+.newsletter input{
+padding:12px;
+width:250px;
+}
+
+.newsletter button{
+padding:12px 18px;
+background:black;
+color:white;
+border:none;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+padding:40px 0;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container nav">
+
+<div class="logo">appleofmyeye</div>
+
+<div class="menu">
+<a href="#">Home</a>
+<a href="#">Shop</a>
+<a href="#">Collection</a>
+<a href="#">Contact</a>
+</div>
+
+<div>
+<span class="cart">Cart</span>
+</div>
+
+</div>
+
+</header>
+
+
+<!-- HERO SLIDER -->
+
+<section class="hero">
+
+<div class="slide active">
+<img src="https://picsum.photos/1200/450?1">
+<div class="hero-text">
+<h1>Kids Fashion Collection</h1>
+</div>
+</div>
+
+<div class="slide">
+<img src="https://picsum.photos/1200/450?2">
+<div class="hero-text">
+<h1>Mom & Kid Couple</h1>
+</div>
+</div>
+
+</section>
+
+
+<!-- CATEGORY -->
+
+<section class="categories container">
+
+<h2>Shop By Category</h2>
+
+<div class="cat-grid">
+
+<div class="cat-card">
+<img src="https://picsum.photos/400?1">
+<div class="cat-title">Boys</div>
+</div>
+
+<div class="cat-card">
+<img src="https://picsum.photos/400?2">
+<div class="cat-title">Girls</div>
+</div>
+
+<div class="cat-card">
+<img src="https://picsum.photos/400?3">
+<div class="cat-title">Mom & Kid</div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section class="products container">
+
+<h2>Best Seller</h2>
+
+<div class="product-grid">
+
+<div class="card">
+<img src="https://picsum.photos/300?4">
+<div class="card-body">
+<h3>Kids T-Shirt</h3>
+<p class="price">$12</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300?5">
+<div class="card-body">
+<h3>Girl Dress</h3>
+<p class="price">$15</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300?6">
+<div class="card-body">
+<h3>Couple Outfit</h3>
+<p class="price">$25</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROMO -->
+
+<section class="promo">
+
+<h2>Summer Sale 30% OFF</h2>
+
+</section>
+
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter">
+
+<h2>Join Our Newsletter</h2>
+
+<input type="email" placeholder="Email address">
+<button>Subscribe</button>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Apple Of My Eye</p>
+
+</footer>
+
+
+<script>
+
+let index = 0
+const slides = document.querySelectorAll(".slide")
+
+function slider(){
+
+slides.forEach(s=>s.style.display="none")
+
+index++
+
+if(index > slides.length){
+index = 1
+}
+
+slides[index-1].style.display="block"
+
+}
+
+setInterval(slider,4000)
+
+</script>
+
+</body>
+</html>
